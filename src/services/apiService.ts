@@ -153,3 +153,4 @@ export async function fetchLiveAirQuality(lat: number, lng: number): Promise<{
   }
   return null;
 }
+
