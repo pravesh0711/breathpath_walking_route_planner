@@ -6,6 +6,22 @@ export interface LocationPoint {
   address?: string;
   lat: number;
   lng: number;
+  country?: string;
+  region?: string;
+  city?: string;
+  place_type?: string;
+}
+
+export interface AutocompletePlace {
+  place_id: string;
+  name: string;
+  formatted_address: string;
+  latitude: number;
+  longitude: number;
+  country?: string;
+  region?: string;
+  city?: string;
+  place_type?: string;
 }
 
 export interface RouteOption {
